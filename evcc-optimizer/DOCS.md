@@ -19,6 +19,19 @@ This addon contains no code of its own: it runs the official optimizer image
 Both addons use the host network, so nothing else needs to be connected. Port
 7050 must be free: do not run a second optimizer addon at the same time.
 
+## Moving from the evcc custom repository
+
+This addon used to be part of the evcc custom addon repository. Home Assistant
+treats it as a new addon:
+
+1. Add this repository in the store.
+2. Uninstall the old **evcc optimizer**; both use port 7050. It stores no data
+   and has no options.
+3. Install **evcc optimizer** from this repository and start it.
+
+`OPTIMIZER_URI` in evcc custom stays `http://localhost:7050`. Until the new
+addon runs, evcc has no optimizer.
+
 ## Version
 
 `version` in `config.yaml` is the build date of the pinned optimizer image, the
